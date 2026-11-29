@@ -75,7 +75,7 @@
     };
 
     function createAdditionProblem(digits) {
-        const needCarry = Math.random() < 0.8;
+        const needCarry = digits > 1 && Math.random() < 0.8;
         let a, b;
         while (true) {
             a = randInt(10 ** (digits - 1), maxValue(digits));
@@ -87,7 +87,7 @@
     }
 
     function createSubtractionProblem(digits) {
-        const needBorrow = Math.random() < 0.8;
+        const needBorrow = digits > 1 && Math.random() < 0.8;
         let a, b;
         while (true) {
             a = randInt(10 ** (digits - 1), maxValue(digits));
